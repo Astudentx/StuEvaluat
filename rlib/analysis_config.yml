@@ -1,0 +1,23 @@
+input:
+  chinese: "01.rawdata/2024二年级录分表-chinese.xlsx"
+  math: "01.rawdata/2025二年级录分表-math.xlsx"
+output:
+  figures_dir: "03.figure"
+  tables_dir: "04.table"
+  cache_dir: "02.datasave"
+plots:
+  class_mean: "M_AllScore.pdf"
+  distribution: "M_ClassDistribution.pdf"
+  rate_compare: "M_优分率与普分率.pdf"
+  level_pie: "学生分布图.pdf"
+  correlation: "M_SubjectCorrelation.pdf"
+tables:
+  class_summary: "class_summary.csv"
+  gender_summary: "gender_summary.csv"
+  class_desc: "class_desc.csv"
+  excellent_rate: "excellent_rate.csv"
+  normal_rate: "normal_rate.csv"
+  level_pie: "level_distribution.csv"
+  math_focus: "math_focus_students.csv"
+  bias_rank: "subject_bias_rank.csv"
+  suggestions: "suggestions.csv"

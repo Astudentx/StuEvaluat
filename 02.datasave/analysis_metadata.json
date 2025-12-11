@@ -1,0 +1,21 @@
+{
+  "generated_at": "2025-12-11 20:38:27.58913",
+  "inputs": {
+    "chinese": "/Users/astudentx/Documents/01.Work/01.Analysis/01wyc_251128_ClassAnalysis/Visualization/01.rawdata/chinese_20251211123823_2024二年级录分表-chinese.xlsx",
+    "math": "/Users/astudentx/Documents/01.Work/01.Analysis/01wyc_251128_ClassAnalysis/Visualization/01.rawdata/math_20251211123823_math_20251211123330_2025二年级录分表-math.xlsx"
+  },
+  "outputs": {
+    "figures": ["03.figure/M_AllScore.pdf", "03.figure/M_ClassDistribution.pdf", "03.figure/M_优分率与普分率.pdf", "03.figure/学生分布图.pdf", "03.figure/M_SubjectCorrelation.pdf"],
+    "tables": {
+      "class_summary": "04.table/class_summary.csv",
+      "gender_summary": "04.table/gender_summary.csv",
+      "class_desc": "04.table/class_desc.csv",
+      "excellent_rate": "04.table/excellent_rate.csv",
+      "normal_rate": "04.table/normal_rate.csv",
+      "level_pie": "04.table/level_distribution.csv",
+      "math_focus": "04.table/math_focus_students.csv",
+      "bias_rank": "04.table/subject_bias_rank.csv",
+      "suggestions": "04.table/suggestions.csv"
+    }
+  }
+}
